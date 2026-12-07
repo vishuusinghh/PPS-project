@@ -1,0 +1,21 @@
+
+#include <stdio.h>
+
+int main()
+{
+    float r, l, b, area;
+
+    printf("Enter radius of circle: ");
+    scanf("%f", &r);
+
+    area = 3.14 * r * r;
+    printf("Area of Circle = %.2f\n", area);
+
+    printf("Enter length and breadth: ");
+    scanf("%f %f", &l, &b);
+
+    area = l * b;
+    printf("Area of Rectangle = %.2f", area);
+
+    return 0;
+}
